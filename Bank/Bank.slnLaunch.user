@@ -1,0 +1,27 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "src\\Bank.Gateway\\Bank.Gateway.Api\\Bank.Gateway.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Bank.Transaction\\Bank.Transaction.Api\\Bank.Transaction.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Bank.Balanced\\Bank.Balance.Api\\Bank.Balance.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Bank.Tranfer\\Bank.Tranfer.Api\\Bank.Tranfer.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Bank.Notification\\Bank.Notification.Api\\Bank.Notification.Api.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

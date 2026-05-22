@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/1.Bank.Gateway/">
+    <Project Path="src/Bank.Gateway/Bank.Gateway.Api/Bank.Gateway.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/2.Bank.Transaction/">
+    <Project Path="src/Bank.Transaction/Bank.Transaction.Api/Bank.Transaction.Api.csproj" Id="8d947283-53bd-491d-b148-4911f3bf9ce1" />
+  </Folder>
+  <Folder Name="/src/3.Bank.Balanced/">
+    <Project Path="src/Bank.Balanced/Bank.Balance.Api/Bank.Balance.Api.csproj" Id="b4d2a846-2b38-4d63-aa82-69ae3b34553d" />
+  </Folder>
+  <Folder Name="/src/4.Bank.Tranfer/">
+    <Project Path="src/Bank.Tranfer/Bank.Tranfer.Api/Bank.Tranfer.Api.csproj" Id="2a1c4aea-4631-4509-9886-201e47233c04" />
+  </Folder>
+  <Folder Name="/src/5.Bank.Notification/">
+    <Project Path="src/Bank.Notification/Bank.Notification.Api/Bank.Notification.Api.csproj" Id="19376eda-9439-4d32-9b8d-50d4f869e2ae" />
+  </Folder>
+</Solution>
